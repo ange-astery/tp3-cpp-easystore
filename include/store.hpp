@@ -1,6 +1,7 @@
+#pragma once
 #include <vector>
+#include "product.hpp"
 
-class Product{};
 class Client{};
 class Command{};
 
