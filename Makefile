@@ -1,0 +1,24 @@
+CXX = clang++
+SRCDIR = src
+INCDIR = include
+BUILDDIR = build
+BINDIR = bin
+CXXFLAGS = -Wall -std=c++17 -I$(INCDIR)
+
+$(BINDIR)/easystore: $(BUILDDIR)/main.o $(BUILDDIR)/store.o
+	mkdir -p $(BINDIR)
+	$(CXX) $^ -o $@
+	./bin/easystore
+
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+$(BUILDDIR)/main.o: $(INCDIR)/store.hpp
+$(BUILDDIR)/store.o: $(INCDIR)/store.hpp
+
+clean:
+	clear
+	-rm -rf $(BUILDDIR) $(BINDIR)
+
+.PHONY: clean
