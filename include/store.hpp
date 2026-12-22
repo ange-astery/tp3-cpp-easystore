@@ -15,4 +15,9 @@ private:
 public:
     Store(std::vector<Product> products, std::vector<Client> clients, std::vector<Command> commands);
     Store();
+
+    void addProduct(const Product& product);
+    std::string getAllProducts();
+    Product* getProductByTitle(std::string product_title);
+    bool updateProductQuantity(std::string product_title, int new_quantity);
 };

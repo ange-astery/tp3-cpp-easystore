@@ -15,6 +15,8 @@ public:
     Product(int id, std::string title, std::string description, int quantity, double price);
 
     int getQuantity() const;
+    std::string getTitle() const;
+
     void updateQuantity(int quantity);
     friend std::ostream& operator<<(std::ostream& os, Product& product);
 };

@@ -6,6 +6,7 @@ BINDIR = bin
 CXXFLAGS = -Wall -std=c++17 -I$(INCDIR)
 
 $(BINDIR)/easystore: $(BUILDDIR)/main.o $(BUILDDIR)/store.o $(BUILDDIR)/product.o
+	clear
 	mkdir -p $(BINDIR)
 	$(CXX) $^ -o $@
 	./bin/easystore

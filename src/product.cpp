@@ -21,6 +21,11 @@ int Product::getQuantity() const
     return this->quantity_;
 }
 
+std::string Product::getTitle() const
+{
+    return this->title_;
+}
+
 void Product::updateQuantity(int quantity)
 {
     this->quantity_ = quantity;
