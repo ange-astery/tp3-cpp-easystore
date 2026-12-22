@@ -1,8 +1,8 @@
 #pragma once
 #include <vector>
 #include "product.hpp"
+#include "client.hpp"
 
-class Client{};
 class Command{};
 
 class Store

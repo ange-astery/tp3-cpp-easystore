@@ -31,7 +31,7 @@ std::string Store::getAllProducts()
 
 Product* Store::getProductByTitle(std::string product_title)
 {
-    for (auto product : this->products_)
+    for (auto& product : this->products_)
     {
         if (product.getTitle() == product_title)
         {

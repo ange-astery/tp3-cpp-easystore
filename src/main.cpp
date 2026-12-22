@@ -1,6 +1,7 @@
 #include <iostream>
-#include "store.hpp"
-#include "product.hpp"
+#include "../include/store.hpp"
+#include "../include/product.hpp"
+#include "../include/client.hpp"
 
 int main()
 {
@@ -18,10 +19,13 @@ int main()
     // std::cout << store.getProductByTitle("MacBook Air")->getQuantity();
 
     // updating a product quantity by name
-    std::cout << store.updateProductQuantity("Nintendo SWITCH", 40);
+    //std::cout << store.updateProductQuantity("Nintendo SWITCH", 40);
 
 
     //display all the products of the store
-    std::cout << store.getAllProducts() << std::endl;
+    //std::cout << store.getAllProducts() << std::endl;
+
+    Client client;
+
     return 0;
 }
