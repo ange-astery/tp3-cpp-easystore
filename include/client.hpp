@@ -2,6 +2,7 @@
 #include <string>
 #include <vector>
 #include <utility>
+#include <ostream>
 
 class Client
 {
@@ -22,5 +23,5 @@ public:
     void clearCart();
     void editQuantity(std::string product_title, int new_quantity);
     void dropFromCart(std::string product_title);
-    friend std::ostream& operator<<(const std::ostream& os, const Client& client);
+    friend std::ostream& operator<<(std::ostream& os, Client& client);
 };

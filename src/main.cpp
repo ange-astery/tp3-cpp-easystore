@@ -26,6 +26,16 @@ int main()
     //std::cout << store.getAllProducts() << std::endl;
 
     Client client;
-
+    // adding to cart
+    client.addToCart("Oranges", 2);
+    // clear the cart
+    client.clearCart();
+    client.addToCart("Tomatoes", 1);
+    client.addToCart("Mangoes", 4);
+    // drop an item
+    client.dropFromCart("Tomatoes");
+    // edit the quantity
+    client.editQuantity("Mangoes", 6);
+    std::cout << client << std::endl;
     return 0;
 }
