@@ -1,4 +1,4 @@
-#include "product.hpp"
+#include "../include/product.hpp"
 #include <sstream>
 
 Product::Product()

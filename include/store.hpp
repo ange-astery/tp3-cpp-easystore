@@ -20,4 +20,11 @@ public:
     std::string getAllProducts();
     Product* getProductByTitle(std::string product_title);
     bool updateProductQuantity(std::string product_title, int new_quantity);
+    //
+    void addClient(const Client& client);
+    std::string getAllClients() const;
+    std::string getClientByID(int client_id) const;
+    void addToClientCart(int client_id, std::string product_title, int quantity);
+    void dropFromClientCart(int client_id, std::string product_title);
+    void editClientCart(std::string product_title, int new_quantity);
 };

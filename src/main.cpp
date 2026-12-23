@@ -26,6 +26,7 @@ int main()
     //std::cout << store.getAllProducts() << std::endl;
 
     Client client;
+    Client another_client(1, "Ange", "Orelien");
     // adding to cart
     client.addToCart("Oranges", 2);
     // clear the cart
@@ -36,6 +37,18 @@ int main()
     client.dropFromCart("Tomatoes");
     // edit the quantity
     client.editQuantity("Mangoes", 6);
-    std::cout << client << std::endl;
+    //std::cout << client << std::endl;
+
+    store.addClient(client);
+    store.addClient(another_client);
+    //std::cout << store.getAllClients() << std::endl;
+    //std::cout << store.getClientByID(1) << std::endl;
+    store.addToClientCart(client.getID(), "MacBook Air", 4);
+
+    //std::cout << store.getClientByID(client.getID()) << std::endl;
+
+    //store.dropFromClientCart(client.getID(), "Mangoes");
+
+    std::cout << store.getClientByID(client.getID()) << std::endl;
     return 0;
 }
