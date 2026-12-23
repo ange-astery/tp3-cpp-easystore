@@ -2,8 +2,7 @@
 #include <vector>
 #include "product.hpp"
 #include "client.hpp"
-
-class Command{};
+#include "command.hpp"
 
 class Store
 {

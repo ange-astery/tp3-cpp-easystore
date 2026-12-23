@@ -5,7 +5,7 @@ BUILDDIR = build
 BINDIR = bin
 CXXFLAGS = -Wall -std=c++17 -I$(INCDIR)
 
-$(BINDIR)/easystore: $(BUILDDIR)/main.o $(BUILDDIR)/store.o $(BUILDDIR)/product.o $(BUILDDIR)/client.o
+$(BINDIR)/easystore: $(BUILDDIR)/main.o $(BUILDDIR)/store.o $(BUILDDIR)/product.o $(BUILDDIR)/client.o $(BUILDDIR)/command.o
 	mkdir -p $(BINDIR)
 	$(CXX) $^ -o $@
 	./bin/easystore
@@ -22,6 +22,8 @@ $(BUILDDIR)/store.o: $(SRCDIR)/product.cpp
 $(BUILDDIR)/product.o: $(INCDIR)/product.hpp
 
 $(BUILDDIR)/client.o: $(INCDIR)/client.hpp
+
+$(BUILDDIR)/command.o: $(INCDIR)/command.hpp
 
 clean:
 	clear
