@@ -108,4 +108,14 @@ void Store::dropFromClientCart(int client_id, std::string product_title)
         }
     }
 }
-void editClientCart(std::string product_title, int new_quantity);
+void Store::editClientCart(int client_id, std::string product_title, int new_quantity)
+{
+    for (auto &client : this->clients_)
+    {
+        if (client.getID() == client_id)
+        {
+            client.editQuantity(product_title, new_quantity);
+            break;
+        }
+    }
+}

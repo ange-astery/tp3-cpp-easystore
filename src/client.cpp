@@ -18,6 +18,11 @@ std::string Client::getLastName() const
 {
     return this->lastname_;
 }
+std::vector<std::pair<std::string, int>> Client::getCart() const
+{
+    return this->cart_;
+}
+
 // methods
 void Client::addToCart(std::string product_title, int quantity)
 {

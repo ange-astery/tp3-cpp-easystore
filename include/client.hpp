@@ -18,6 +18,7 @@ public:
     int getID() const;
     std::string getFirstName() const;
     std::string getLastName() const;
+    std::vector<std::pair<std::string, int>> getCart() const;
     // methods
     void addToCart(std::string product_title, int quantity);
     void clearCart();

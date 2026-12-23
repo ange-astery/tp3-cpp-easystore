@@ -45,10 +45,11 @@ int main()
     //std::cout << store.getClientByID(1) << std::endl;
     store.addToClientCart(client.getID(), "MacBook Air", 4);
 
-    //std::cout << store.getClientByID(client.getID()) << std::endl;
+    std::cout << store.getClientByID(client.getID()) << std::endl;
 
     //store.dropFromClientCart(client.getID(), "Mangoes");
 
+    store.editClientCart(client.getID(), "MacBook Air", 10);
     std::cout << store.getClientByID(client.getID()) << std::endl;
     return 0;
 }

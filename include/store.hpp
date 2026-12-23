@@ -26,5 +26,5 @@ public:
     std::string getClientByID(int client_id) const;
     void addToClientCart(int client_id, std::string product_title, int quantity);
     void dropFromClientCart(int client_id, std::string product_title);
-    void editClientCart(std::string product_title, int new_quantity);
+    void editClientCart(int client_id, std::string product_title, int new_quantity);
 };
