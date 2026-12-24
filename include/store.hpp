@@ -26,4 +26,9 @@ public:
     void addToClientCart(int client_id, std::string product_title, int quantity);
     void dropFromClientCart(int client_id, std::string product_title);
     void editClientCart(int client_id, std::string product_title, int new_quantity);
+    //
+    void addCommand(const Command &command);
+    void updateCommandStatus(int command_id);
+    std::string getAllCommands() const;
+    std::string getCommandByClient(int client_id);
 };

@@ -1,10 +1,15 @@
 #include "../include/command.hpp"
 #include <ostream>
 
-Command::Command(Client client)
-    :client_(client), is_delivered_(false)
+Command::Command(int command_id, Client client)
+    :command_id_(command_id), client_(client), is_delivered_(false)
 {
 
+}
+
+int Command::getID() const
+{
+    return this->command_id_;
 }
 
 Client Command::getClient() const

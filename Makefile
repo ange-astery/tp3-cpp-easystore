@@ -18,6 +18,8 @@ $(BUILDDIR)/main.o: $(INCDIR)/store.hpp
 
 $(BUILDDIR)/store.o: $(INCDIR)/store.hpp
 $(BUILDDIR)/store.o: $(SRCDIR)/product.cpp
+$(BUILDDIR)/store.o: $(SRCDIR)/client.cpp
+$(BUILDDIR)/store.o: $(SRCDIR)/command.cpp
 
 $(BUILDDIR)/product.o: $(INCDIR)/product.hpp
 

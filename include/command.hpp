@@ -1,17 +1,18 @@
 #pragma once
-#include <string>
 #include <ostream>
 #include "client.hpp"
 
 class Command
 {
 private:
+    int command_id_;
     const Client client_;
     bool is_delivered_;
 
 public:
-    Command(Client client);
+    Command(int command_id, Client client);
     // getters
+    int getID() const;
     Client getClient() const;
     bool isDelivered() const;
     // additional

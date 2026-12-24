@@ -119,3 +119,43 @@ void Store::editClientCart(int client_id, std::string product_title, int new_qua
         }
     }
 }
+
+void Store::addCommand(const Command& command)
+{
+    this->commands_.push_back(command);
+}
+
+void Store::updateCommandStatus(int command_id)
+{
+    for (auto &command : commands_)
+    {
+        if (command.getID() == command_id)
+        {
+            command.deliver();
+            break;
+        }
+    }
+}
+
+std::string Store::getAllCommands() const
+{
+    std::ostringstream oss;
+    for (auto command : commands_)
+    {
+        oss << command << "\n\n";
+    }
+    return oss.str();
+}
+
+std::string Store::getCommandByClient(int client_id)
+{
+    std::ostringstream oss;
+    for (auto command : commands_)
+    {
+        if (command.getClient().getID() == client_id)
+        {
+            oss << command << "\n\n";
+        }
+    }
+    return oss.str();
+}
